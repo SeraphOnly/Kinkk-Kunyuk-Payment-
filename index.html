@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kinkk Kunyukk Payment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;font-family:Poppins}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#081a12,#0b2a1b);
+  color:#fff;
+}
+
+/* HEADER */
+.header{
+  padding:16px;
+  background:rgba(5,30,20,.95);
+  border-bottom:1px solid rgba(255,255,255,.05);
+}
+.logo{
+  font-size:24px;
+  font-weight:600;
+  color:#4dff9a;
+}
+.logo span{color:#2cff7a}
+
+/* CONTENT */
+.container{
+  max-width:420px;
+  margin:auto;
+  padding:20px;
+}
+
+.title{
+  text-align:center;
+  font-size:28px;
+  margin:20px 0;
+  color:#4dff9a;
+  text-shadow:0 0 20px rgba(77,255,154,.9);
+}
+
+/* QRIS CARD */
+.qris-card{
+  background:#040f0a;
+  border-radius:20px;
+  padding:15px;
+  box-shadow:0 0 30px rgba(77,255,154,.6);
+  border:1px solid rgba(255,255,255,.08);
+}
+.qris-card img{
+  width:100%;
+  border-radius:12px;
+}
+.qris-text{
+  text-align:center;
+  margin-top:12px;
+  color:#c8ffe6;
+}
+
+/* PAYMENT LIST */
+.pay-box{
+  margin-top:20px;
+  background:rgba(5,30,20,.95);
+  border-radius:16px;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 0 18px rgba(77,255,154,.35);
+}
+.pay-info{
+  font-size:14px;
+}
+.pay-info b{
+  color:#4dff9a;
+}
+.copy-btn{
+  background:linear-gradient(135deg,#2cff7a,#00b85c);
+  border:none;
+  padding:10px 16px;
+  border-radius:12px;
+  color:#003d20;
+  font-weight:600;
+  box-shadow:0 0 18px rgba(77,255,154,.9);
+}
+
+/* CONFIRM BUTTON */
+.confirm{
+  margin:30px 0;
+}
+.confirm a{
+  display:block;
+  text-align:center;
+  padding:16px;
+  background:linear-gradient(135deg,#2cff7a,#00b85c);
+  border-radius:20px;
+  color:#003d20;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:600;
+  box-shadow:0 0 35px rgba(77,255,154,1);
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#9fffd2;
+  padding-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">&lt;/&gt; <span>Kinkk </span>Kunyukk</div>
+</div>
+
+<div class="container">
+
+  <div class="title">Payment Metode</div>
+
+  <div class="qris-card">
+    <img src="https://files.catbox.moe/wfhzzt.png" alt="QRIS">
+    <div class="qris-text">Mohon Di Baca Terlebih Dahulu</div>
+  </div>
+
+  <div class="pay-box">
+    <div class="pay-info">
+      <b>DANA</b><br>
+      087875761399
+    </div>
+    <button class="copy-btn" onclick="copyText('087875761399')">Salin</button>
+  </div>
+
+  <div class="pay-box">
+    <div class="pay-info">
+      <b>OVO</b><br>
+      Ke Dana/Qris
+    </div>
+    <button class="copy-btn" onclick="copyText('Tidak Tersedia')">Salin</button>
+  </div>
+
+  <div class="pay-box">
+    <div class="pay-info">
+      <b>GOPAY</b><br>
+      Ke Dana/Qris
+    </div>
+    <button class="copy-btn" onclick="copyText('Tidak Tersedia')">Salin</button>
+  </div>
+
+  <div class="confirm">
+    <a href="https://wa.me/6287890577220" target="_blank">
+      Konfirmasi Pembayaran
+    </a>
+  </div>
+
+  <div class="footer">
+    © 2025-2026 Kinkk Kunyuk. Website Payment</div>
+
+</div>
+
+<script>
+function copyText(text){
+  navigator.clipboard.writeText(text);
+  alert("Nomor berhasil disalin");
+}
+</script>
+
+</body>
+</html>
